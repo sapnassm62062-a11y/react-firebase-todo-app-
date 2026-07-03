@@ -1,0 +1,36 @@
+.dashboard{
+display:flex;
+background:#f4f7fb;
+min-height:100vh;
+}
+
+.main-content{
+margin-left:250px;
+padding:40px;
+width:100%;
+}
+
+.todo-container{
+margin-top:30px;
+}
+
+.empty{
+background:white;
+padding:60px;
+text-align:center;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.empty h2{
+margin-bottom:10px;
+}
+
+@media(max-width:768px){
+
+.main-content{
+margin-left:0;
+padding:20px;
+}
+
+}

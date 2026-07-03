@@ -1,0 +1,56 @@
+.todo-form-card{
+background:#fff;
+padding:25px;
+border-radius:18px;
+box-shadow:0 8px 25px rgba(0,0,0,.08);
+margin-bottom:30px;
+}
+
+.todo-form-card h2{
+margin-bottom:20px;
+color:#222;
+font-size:24px;
+}
+
+.todo-form-card form{
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+.todo-form-card input,
+.todo-form-card textarea{
+padding:14px 16px;
+border:1px solid #ddd;
+border-radius:10px;
+font-size:15px;
+outline:none;
+transition:.3s;
+}
+
+.todo-form-card input:focus,
+.todo-form-card textarea:focus{
+border-color:#5B3DF5;
+box-shadow:0 0 0 3px rgba(91,61,245,.15);
+}
+
+.todo-form-card textarea{
+height:120px;
+resize:none;
+}
+
+.todo-form-card button{
+background:#5B3DF5;
+color:white;
+border:none;
+padding:14px;
+font-size:16px;
+border-radius:10px;
+cursor:pointer;
+font-weight:600;
+transition:.3s;
+}
+
+.todo-form-card button:hover{
+background:#4328d8;
+}
